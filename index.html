@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0e0c0d">
+    <meta name="description" content="A little guide to getting to know Binh Nguyen, a digital media student based in Ho Chi Minh City.">
+    <title>Binh Nguyen's Portfolio</title>
+    <link rel="icon" type="image/webp" href="assets/home/logo/icongraphy.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Homemade+Apple&family=Lacquer&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="home-page">
+    <!--loading screen-->
+    <div
+  class="page-loader"
+  id="page-loader"
+  data-light="yellow"
+  role="status"
+  aria-live="polite"
+  aria-label="Loading portfolio"
+>
+  <div class="page-loader__stage">
+    <picture class="page-loader__art" aria-hidden="true">
+      <source media="(max-width: 600px)" srcset="assets/loading/loader-mobile-2x.webp">
+      <source media="(max-width: 1024px)" srcset="assets/loading/loader-tablet-2x.webp">
+      <img src="assets/loading/loader-desktop-2x.webp" alt="" decoding="sync">
+    </picture>
+
+    <!-- Only the active bulb lights up over your dimmed Figma bulbs -->
+    <span class="page-loader__bulb page-loader__bulb--pink" aria-hidden="true"></span>
+    <span class="page-loader__bulb page-loader__bulb--yellow" aria-hidden="true"></span>
+    <span class="page-loader__bulb page-loader__bulb--green" aria-hidden="true"></span>
+
+    <!-- Aligned over your empty blue LOADING box -->
+    <div class="page-loader__box">
+      <div class="page-loader__meter">
+        <div class="page-loader__track" aria-hidden="true">
+          <div class="page-loader__fill"></div>
+        </div>
+        <span class="page-loader__label">LOADING</span>
+      </div>
+      <span class="page-loader__percent" id="loader-percent">0%</span>
+    </div>
+  </div>
+</div>
+    <div id="home" aria-hidden="true"></div>
+    <header class="site-header">
+      <a href="index.html" class="brand-logo" aria-label="Binh Nguyen Home">
+        <img src="assets/home/logo/logo.svg" class="logo-base" alt="Binh Nguyen portfolio">
+        <img src="assets/home/logo/logo-hover-top.svg" class="logo-badge logo-badge--top" alt="">
+        <img src="assets/home/logo/logo-hover-bottom.svg" class="logo-badge logo-badge--bottom" alt="">
+      </a>
+
+      <div class="header-right">
+        <p class="header-status">
+          <span class="status-primary">Digital Media Student</span>
+          <span class="status-secondary">Ho Chi Minh Based</span>
+        </p>
+
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="full-page-menu">
+          <span class="menu-asterisk">*</span><span class="menu-label wave-link">MENU</span>
+        </button>
+      </div>
+    </header>
+
+    <nav id="full-page-menu" class="menu-overlay" aria-label="Main navigation" hidden>
+  <div class="menu-header">
+    <a href="index.html" class="brand-logo" aria-label="Binh Nguyen Home">
+      <img src="assets/home/logo/logo.svg" class="logo-base" alt="Binh Nguyen logo">
+    </a>
+
+    <p class="menu-tagline">All roads lead to somewhere!</p>
+
+    <div class="header-right">
+      <p class="header-status">
+        <span class="status-primary">Digital Media Student</span>
+        <span class="status-secondary">Ho Chi Minh Based</span>
+      </p>
+
+      <button class="menu-close" type="button" aria-label="Close menu">
+        <span class="menu-asterisk menu-asterisk--green">*</span><span class="menu-label wave-link">CLOSE</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="menu-body">
+    <div class="menu-nav-col">
+      <p class="menu-prompt">Where to next? Feel free to explore :D</p>
+      <ul class="menu-links">
+        <li><a href="work.html" class="menu-pill menu-pill--blue">Works</a></li>
+        <li><a href="about.html" class="menu-pill menu-pill--pink">About</a></li>
+        <li><a href="playground.html" class="menu-pill menu-pill--green">Playground</a></li>
+      </ul>
+    </div>
+
+      <div class="menu-visual-col">
+          <img src="assets/home/menu-illustration.svg" alt="Menu illustration">
+          <a href="mailto:binhnguyenlt3010@gmail.com" class="menu-cta menu-cta--svg" aria-label="Let's cross paths!">
+            <img src="assets/home/menu-button.svg" class="menu-button-default" alt="">
+            <img src="assets/home/menu-button-hover.svg" class="menu-button-hover" alt="">
+          </a>
+        </div>
+      </div>
+  <div class="menu-footer">
+    <p class="footer-text">Copyright © 2026 Binh Nguyen<br>All rights reserved.</p>
+    <div class="menu-footer-notes">
+      <p class="footer-text">Made with curiosity,<br>chaos and a lot of caffein.</p>
+      <p class="footer-text">Available for new<br>adventures!!!</p>
+    </div>
+  </div>
+</nav>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-map-anchor" aria-hidden="true"></div>
+        <div class="hero-content">
+          <h1 id="hero-title">
+            <span class="text-pink">Hello</span><br>
+            World!!
+          </h1>
+          <p class="hero-subtitle">Welcome to my digital territory :></p>
+          <p class="hero-body">
+            This place is a little guide to getting to know me: who I am, how I work, and the little things that make me, well, me! More than anything, I hope you enjoy your visit and have a lovely time exploring!
+          </p>
+          <a href="#map-section" class="btn-cta">Scroll down to see <p class="btn-style">more!</p></a>
+        </div>
+      </section>
+
+      <section class="map-section" id="map-section" aria-label="Interactive portfolio map">
+        <div class="map-stage" id="map-stage">
+          <!-- Tablet map (601px – 1024px) -->
+          <div class="map-responsive map-responsive--tablet">
+            <div class="map-responsive__frame">
+              <img src="assets/home/map/map-work-tablet.png" class="map-layer-image map-layer-image--work" alt="" draggable="false">
+              <a href="work.html" class="map-layer-link map-layer-link--work" aria-label="Explore Work"></a>
+              <img src="assets/home/map/map-about-tablet.png" class="map-layer-image map-layer-image--about" alt="" draggable="false">
+              <a href="about.html" class="map-layer-link map-layer-link--about" aria-label="Explore About"></a>
+              <img src="assets/home/map/map-playground-tablet.png" class="map-layer-image map-layer-image--playground" alt="" draggable="false">
+              <a href="playground.html" class="map-layer-link map-layer-link--playground" aria-label="Explore Playground"></a>
+
+              <!-- Swap this <img> for the inline <svg class="map-rec-line" aria-hidden="true"> for exact stroke-path drawing -->
+              <img
+                src="assets/home/map/recommend-line-tablet.svg"
+                class="map-rec-line"
+                alt=""
+                aria-hidden="true"
+                draggable="false"
+              >
+            </div>
+            <p class="map-responsive__hint">Tap Work, About, or Playground to explore!</p>
+          </div>
+
+          <!-- Mobile map (≤ 600px) -->
+          <div class="map-responsive map-responsive--mobile">
+            <div class="map-responsive__frame">
+              <img src="assets/home/map/map-work-mobile.png" class="map-layer-image map-layer-image--work" alt="" draggable="false">
+              <a href="work.html" class="map-layer-link map-layer-link--work" aria-label="Explore Work"></a>
+              <img src="assets/home/map/map-about-mobile.png" class="map-layer-image map-layer-image--about" alt="" draggable="false">
+              <a href="about.html" class="map-layer-link map-layer-link--about" aria-label="Explore About"></a>
+              <img src="assets/home/map/map-playground-mobile.png" class="map-layer-image map-layer-image--playground" alt="" draggable="false">
+              <a href="playground.html" class="map-layer-link map-layer-link--playground" aria-label="Explore Playground"></a>
+
+              <!-- Swap this <img> for the inline <svg class="map-rec-line" aria-hidden="true"> for exact stroke-path drawing -->
+              <img
+                src="assets/home/map/recommend-line-mobile.svg"
+                class="map-rec-line"
+                alt=""
+                aria-hidden="true"
+                draggable="false"
+              >
+            </div>
+            <p class="map-responsive__hint">Tap Work, About, or Playground to explore!</p>
+          </div>
+
+          <div class="map-intro-flat-frame">
+            <img
+              src="assets/home/map/full-map.png"
+              class="map-intro-flat"
+              alt="Creative Roundabout portfolio map preview"
+            >
+          </div>
+
+          <div class="map-artboard">
+            <div class="map-interactive">
+              <a href="work.html" class="map-piece map-work" data-zone="work" aria-label="Explore Work">
+                <img src="assets/home/map/map-work.svg" class="map-base" alt="">
+              </a>
+
+              <a href="about.html" class="map-piece map-about" data-zone="about" aria-label="Explore About">
+                <img src="assets/home/map/map-about.svg" class="map-base" alt="">
+              </a>
+
+              <a href="playground.html" class="map-piece map-playground" data-zone="playground" aria-label="Explore Playground">
+                <img src="assets/home/map/map-playground.svg" class="map-base" alt="">
+              </a>
+
+              <img src="assets/home/map/recommend-work-to-about.svg" class="recommend-line line-work-about" alt="">
+              <img src="assets/home/map/recommend-about-to-playground.svg" class="recommend-line line-about-playground" alt="">
+            </div>
+
+            <img src="assets/home/map/group-work-building-flower.png" class="sticker draggable-sticker sticker-work-building" data-zone="work" alt="Draggable work-area sticker" draggable="false">
+            <img src="assets/home/map/group-work-nogps-stool.png" class="sticker draggable-sticker sticker-work-nogps" data-zone="work" alt="Draggable work-area sticker" draggable="false">
+            <img src="assets/home/map/sticker-traffic-light.png" class="sticker draggable-sticker sticker-traffic" data-zone="work" alt="Draggable work-area sticker" draggable="false">
+            <img src="assets/home/map/pink-heart.png" class="sticker draggable-sticker sticker-creative-square" data-zone="work" alt="Draggable work-area sticker" draggable="false">
+            <img src="assets/home/map/sticker-headphones.png" class="sticker draggable-sticker sticker-headphones" data-zone="work" alt="Draggable work-area sticker" draggable="false">
+            <img src="assets/home/map/sticker-do-not-stop.png" class="sticker draggable-sticker sticker-do-not-stop" data-zone="work" alt="Draggable work-area sticker" draggable="false">
+
+            <img src="assets/home/map/about-sneaker.png" class="sticker draggable-sticker sticker-about-sneaker" data-zone="about" alt="Draggable about-area sticker" draggable="false">
+            <img src="assets/home/map/group-about-building-excl.png" class="sticker draggable-sticker sticker-about-building" data-zone="about" alt="Draggable about-area sticker" draggable="false">
+            <img src="assets/home/map/sticker-cake.png" class="sticker draggable-sticker sticker-cake" data-zone="about" alt="Draggable about-area sticker" draggable="false">
+            <img src="assets/home/map/sticker-pin-here.png" class="sticker draggable-sticker sticker-pin-here" data-zone="about" alt="Draggable about-area sticker" draggable="false">
+            <img src="assets/home/map/medicated-oil.png" class="sticker draggable-sticker sticker-bottle" data-zone="about" alt="Draggable about-area sticker" draggable="false">
+
+            <img src="assets/home/map/group-playground-building-cap-note.png" class="sticker draggable-sticker sticker-playground-main" data-zone="playground" alt="Draggable playground-area sticker" draggable="false">
+            <img src="assets/home/map/sticker-spring-rider.png" class="sticker draggable-sticker sticker-dog" data-zone="playground" alt="Draggable playground-area sticker" draggable="false">
+            <img src="assets/home/map/sticker-star-balm.png" class="sticker draggable-sticker sticker-compass" data-zone="playground" alt="Draggable playground-area sticker" draggable="false">
+          </div>
+        </div>
+      </section>
+      <section class="guide-section" id="guide">
+        <div class="guide-visual">
+          <img src="assets/home/nice-to-see-you-illustration.svg" alt="A little guide for the curious">
+        </div>
+
+        <div class="guide-copy reveal">
+          <h2 class="section-title">
+            <span class="text-pink">Nice to</span><br>
+            see you!
+          </h2>
+          <p>You've got the guide to my territory now, so feel free to head back whenever you need it! And if you get a little lost, that's fine. Take your time wandering around; there's still plenty more to discover!</p>
+          <p>This place is also an archive of my works, where I can have fun with the things I've created. And if you're a potential employer, I hope this little place helps you discover who I am and what I could bring to your team and how I could contribute.</p>
+          <p>So, feel free to have a look around. Thank you for stopping by!</p>
+        </div>
+      </section>
+
+      <section class="brief-section reveal" id="brief">
+        <div class="brief-intro">
+          <h2 class="section-title">IN a brief<br>way...</h2>
+          <p>As a digital media student, I enjoy exploring different corners of the digital and visual world, always experimenting and expanding my creative skills. More than that, I'm an eager learner who loves trying new things while building on what I already know.</p>
+          <p>But, just so you know...</p>
+        </div>
+
+        <div class="brief-column brief-strengths">
+          <p class="brief-label">What I confidently can do</p>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-text">Graphics Design</span>
+              <img src="assets/about/sticker-flower.svg" class="skill-sticker skill-sticker--right skill-sticker--right-1" alt="" draggable="false">
+            </li>
+            <li class="skill-item">
+              <span class="skill-text">Illustrations</span>
+              <img src="assets/home/shoes.svg" class="skill-sticker skill-sticker--left skill-sticker--left-1" alt="" draggable="false">
+            </li>
+            <li class="skill-item">
+              <span class="skill-text">Interface Design</span>
+              <img src="assets/about/sticker-balm.svg" class="skill-sticker skill-sticker--right skill-sticker--right-2" alt="" draggable="false">
+            </li>
+          </ul>
+        </div>
+
+        <div class="brief-column brief-learning">
+          <h3 class="brief-label">Things I'm also exploring</h3>
+          <div class="block-stack">
+            <div class="drag-block drag-block--pink draggable-block" role="button" tabindex="0">Interactive<br>Design</div>
+            <div class="drag-block drag-block--blue draggable-block" role="button" tabindex="0">Photography</div>
+            <div class="drag-block drag-block--green draggable-block" role="button" tabindex="0">3D Modeling</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" id="contact">
+  <div class="cta-left">
+    <h2 class="cta-heading">
+      <span class="cta-line cta-line--top">
+        <span class="text-green">Think</span>
+        <img
+          src="assets/home/cta-button/shoes.svg"
+          class="cta-sticker cta-sticker--shoes"
+          alt="Sneaker sticker"
+          draggable="false"
+        >
+      </span>
+      <span class="cta-line cta-line--bottom">
+        <img
+          src="assets/home/cta-button/flower.svg"
+          class="cta-sticker cta-sticker--flower"
+          alt="Flower sticker"
+          draggable="false"
+        >
+        <span class="cta-we-vibe">
+          <span>we vibe!</span>
+          <span class="contact-caption">Always available for new<br>collaborations and adventures!!!</span>
+        </span>
+      </span>
+    </h2>
+  </div>
+
+  <a href="mailto:binhnguyenlt3010@gmail.com" class="cta-banner">
+    <span class="cta-top">
+      <span class="cta-label">LET'S</span>
+      <svg class="cta-arrow" viewBox="0 0 180 48" fill="none" aria-hidden="true">
+        <path
+          d="M0 24H172M150 6L172 24L150 42"
+          stroke="currentColor"
+          stroke-width="6"
+          stroke-linecap="square"
+          stroke-linejoin="miter"
+        />
+      </svg>
+    </span>
+    <span class="cta-label">CROSS PATHS!</span>
+  </a>
+</section> 
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <span class="footer-label">Explore</span>
+          <a href="#home" class="footer-nav-home">Home</a>
+          <a href="work.html" class="footer-nav-works">Works</a>
+          <a href="about.html" class="footer-nav-about">About</a>
+          <a href="playground.html" class="footer-nav-playground">Playground</a>
+        </nav>
+
+        <div class="footer-social">
+          <span class="footer-label">Find me elsewhere</span>
+          <a class="footer-nav-social" href="https://www.facebook.com/letranbinhnguyen/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <img src="assets/home/facebook-icon.svg" class="footer-social-icon" alt="Facebook">
+            <span class="footer-social-text wave-link">Facebook</span>
+          </a>
+          <a class="footer-nav-social" href="https://www.instagram.com/sidequestofbnguyn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <img src="assets/home/instagram-icon.svg" class="footer-social-icon" alt="Instagram">
+            <span class="footer-social-text wave-link">Instagram</span>
+          </a>
+          <a class="footer-nav-social" href="mailto:binhnguyenlt3010@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail">
+            <img src="assets/home/gmail-icon.svg" class="footer-social-icon" alt="Gmail">
+            <span class="footer-social-text wave-link">Gmail</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark">
+        <picture>
+          <source media="(max-width: 600px)" srcset="assets/home/footer-mobile.svg">
+          <source media="(max-width: 1024px)" srcset="assets/home/footer-tablet-2x.webp">
+          <img src="assets/home/footer-desktop-2x.webp" class="footer-lettermark" alt="Binh Nguyen">
+        </picture>
+      </div>
+
+      <hr class="solid">
+
+      <div class="footer-bottom">
+        <p>Copyright © 2026 Binh Nguyen<br>All rights reserved.</p>
+        <p>All roads lead to somewhere!</p>
+        <a href="#home" class="footer-back-to-top" aria-label="Back to top">
+          <span>Back to top</span>
+          <img src="assets/home/footer-button-mobile.svg" class="footer-back-to-top-icon" alt="">
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

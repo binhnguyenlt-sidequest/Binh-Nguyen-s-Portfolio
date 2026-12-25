@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0e0c0d">
+    <meta name="description" content="A little guide to getting to know Binh Nguyen, a digital media student based in Ho Chi Minh City.">
+    <title>Binh Nguyen — Portfolio</title>
+    <link rel="icon" type="image/webp" href="assets/home/logo/icongraphy.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Homemade+Apple&family=Lacquer&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+
+  <body class="playground-page">
+    <div class="page-loader" id="page-loader" data-light="yellow" role="status" aria-live="polite" aria-label="Loading playground">
+      <div class="page-loader__stage">
+        <picture class="page-loader__art" aria-hidden="true">
+          <source media="(max-width: 600px)" srcset="assets/loading/loader-mobile-2x.webp">
+          <source media="(max-width: 1024px)" srcset="assets/loading/loader-tablet-2x.webp">
+          <img src="assets/loading/loader-desktop-2x.webp" alt="" decoding="sync">
+        </picture>
+        <span class="page-loader__bulb page-loader__bulb--pink" aria-hidden="true"></span>
+        <span class="page-loader__bulb page-loader__bulb--yellow" aria-hidden="true"></span>
+        <span class="page-loader__bulb page-loader__bulb--green" aria-hidden="true"></span>
+        <div class="page-loader__box">
+          <div class="page-loader__meter">
+            <div class="page-loader__track" aria-hidden="true">
+              <div class="page-loader__fill"></div>
+            </div>
+            <span class="page-loader__label">LOADING</span>
+          </div>
+          <span class="page-loader__percent" id="loader-percent">0%</span>
+        </div>
+      </div>
+    </div>
+    <div id="home" aria-hidden="true"></div>
+    <header class="site-header">
+      <a href="index.html" class="brand-logo" aria-label="Binh Nguyen Home">
+        <img src="assets/home/logo/logo.svg" class="logo-base" alt="Binh Nguyen portfolio">
+        <img src="assets/home/logo/logo-hover-top.svg" class="logo-badge logo-badge--top" alt="">
+        <img src="assets/home/logo/logo-hover-bottom.svg" class="logo-badge logo-badge--bottom" alt="">
+      </a>
+
+      <div class="header-right">
+        <p class="header-status">
+          <span class="status-primary">Digital Media Student</span>
+          <span class="status-secondary">Ho Chi Minh Based</span>
+        </p>
+
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="full-page-menu">
+          <span class="menu-asterisk">*</span><span class="menu-label wave-link">MENU</span>
+        </button>
+      </div>
+    </header>
+
+    <nav id="full-page-menu" class="menu-overlay" aria-label="Main navigation" hidden>
+  <div class="menu-header">
+    <a href="index.html" class="brand-logo" aria-label="Binh Nguyen Home">
+      <img src="assets/home/logo/logo.svg" class="logo-base" alt="Binh Nguyen logo">
+    </a>
+
+    <p class="menu-tagline">All roads lead to somewhere!</p>
+
+    <div class="header-right">
+      <p class="header-status">
+        <span class="status-primary">Digital Media Student</span>
+        <span class="status-secondary">Ho Chi Minh Based</span>
+      </p>
+
+      <button class="menu-close" type="button" aria-label="Close menu">
+        <span class="menu-asterisk menu-asterisk--green">*</span><span class="menu-label wave-link">CLOSE</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="menu-body">
+    <div class="menu-nav-col">
+      <p class="menu-prompt">Where to next? Feel free to explore :D</p>
+      <ul class="menu-links">
+        <li><a href="work.html" class="menu-pill menu-pill--blue">Works</a></li>
+        <li><a href="about.html" class="menu-pill menu-pill--pink">About</a></li>
+        <li><a href="playground.html" class="menu-pill menu-pill--green">Playground</a></li>
+      </ul>
+    </div>
+
+      <div class="menu-visual-col">
+          <img src="assets/home/menu-illustration.svg" alt="Menu illustration">
+          <a href="mailto:binhnguyenlt3010@gmail.com" class="menu-cta menu-cta--svg" aria-label="Let's cross paths!">
+            <img src="assets/home/menu-button.svg" class="menu-button-default" alt="">
+            <img src="assets/home/menu-button-hover.svg" class="menu-button-hover" alt="">
+          </a>
+        </div>
+      </div>
+  <div class="menu-footer">
+    <p class="footer-text">Copyright © 2026 Binh Nguyen<br>All rights reserved.</p>
+    <div class="menu-footer-notes">
+      <p class="footer-text">Made with curiosity,<br>chaos and a lot of caffein.</p>
+      <p class="footer-text">Available for new<br>adventures!!!</p>
+    </div>
+  </div>
+</nav>
+        <main class="playground-main">
+        <section class="playground-viewport" id="playground-viewport" aria-label="Interactive playground canvas">
+            <!-- Centered title anchor -->
+            <div class="playground-center" id="playground-center">
+            <h1 class="playground-title">Playground</h1>
+            <p class="playground-hint">Drag to wander · Click a piece to inspect</p>
+            </div>
+
+            <!-- Draggable 2400 × 1600 board -->
+            <div class="playground-world" id="playground-world">
+            <!-- Upper-left -->
+            <button
+                type="button"
+                class="playground-item"
+                style="--x: 560px; --y: 470px; --w: 210px; --ratio: 1 / 1;"
+                data-title="Piece 01"
+                data-category="School Works / Web-interaction"
+                data-year="2026"
+                data-image="assets/playground/piece-1.png"
+                data-alt="Playground experiment 01"
+                data-overview="A small exercise in class using canvas and p5.js"
+                data-credits=""
+            >
+                <img src="assets/playground/piece-1.png" alt="Playground experiment 01" draggable="false">
+            </button>
+
+            <!-- Top-center-left (peeks behind header) -->
+            <button
+                type="button"
+                class="playground-item"
+                style="--x: 900px; --y: 270px; --w: 220px; --ratio: 4 / 5;"
+                data-title="Piece 02"
+                data-category="School Works / Illustration"
+                data-year="2026"
+                data-image="assets/playground/piece-2.png"
+                data-alt="Playground experiment 02"
+                data-overview="UI Components"
+                data-credits=""
+            >
+                <img src="assets/playground/piece-2.png" alt="Playground experiment 02" draggable="false">
+            </button>
+
+            <!-- Top-center-right -->
+            <button
+                type="button"
+                class="playground-item"
+                style="--x: 1260px; --y: 400px; --w: 220px; --ratio: 4 / 5;"
+                data-title="Piece 03"
+                data-category="School Works / Web-interaction"
+                data-year="2026"
+                data-image="assets/playground/piece-3.png"
+                data-alt="Playground experiment 03"
+                data-overview="A small exercise in class using canvas and p5.js."
+                data-credits="Credits go here if collaborative."
+            >
+                <img src="assets/playground/piece-3.png" alt="Playground experiment 03" draggable="false">
+            </button>
+
+            <!-- Right -->
+            <button
+                type="button"
+                class="playground-item"
+                style="--x: 1580px; --y: 540px; --w: 230px; --ratio: 4 / 5;"
+                data-title="Piece 04"
+                data-category="School Works"
+                data-year="2026"
+                data-image="assets/playground/piece4.png"
+                data-alt="Playground experiment 04"
+                data-overview="Digital Video - Color Test"
+                data-credits=""
+            >
+                <img src="assets/playground/piece4.png" alt="Playground experiment 04" draggable="false">
+            </button>
+
+            <!-- Far-left (bleeds off left edge on load) -->
+            <button
+                type="button"
+                class="playground-item"
+                style="--x: 380px; --y: 920px; --w: 210px; --ratio: 4 / 5;"
+                data-title="Piece 05"
+                data-category="Personal / Graphic"
+                data-year="2025"
+                data-image="assets/playground/piece-5.png"
+                data-alt="Playground experiment 05"
+                data-overview="Poster."
+                data-credits=""
+            >
+                <img src="assets/playground/piece-5.png" alt="Playground experiment 05" draggable="false">
+            </button>
+
+            <!-- Lower-left -->
+            <button
+                type="button"
+                class="playground-item"
+                style="--x: 780px; --y: 910px; --w: 210px; --ratio: 10 / 11;"
+                data-title="Piece 06"
+                data-category="School/ 3D"
+                data-year="2026"
+                data-image="assets/playground/piece-6.png"
+                data-alt="Playground experiment 06"
+                data-overview="3D Project."
+                data-credits=""
+            >
+                <img src="assets/playground/piece-6.png" alt="Playground experiment 06" draggable="false">
+            </button>
+
+            <!-- Bottom-center (bleeds off bottom edge on load) -->
+            <button
+                type="button"
+                class="playground-item"
+                style="--x: 1100px; --y: 1110px; --w: 240px; --ratio: 4 / 3;"
+                data-title="Piece 07"
+                data-category="School Works / Illustration"
+                data-year="2025"
+                data-image="assets/playground/piece-7.png"
+                data-alt="Playground experiment 07"
+                data-overview="Background Illustration"
+                data-credits=""
+            >
+                <img src="assets/playground/piece-7.png" alt="Playground experiment 07" draggable="false">
+            </button>
+
+            <!-- Lower-right -->
+
+        
+            <button
+                type="button"
+                class="playground-item"
+                style="--x: 1470px; --y: 960px; --w: 200px; --ratio: 10 / 11;"
+                data-title="Piece 08"
+                data-category=" School Works / Web-interaction"
+                data-year="2026"
+                data-image="assets/playground/piece-8.png"
+                data-alt="Playground experiment 08"
+                data-overview="A small exercise in class using canvas and p5.js"
+                data-credits=""
+            >
+                <img src="assets/playground/piece-8.png" alt="Playground experiment 08" draggable="false">
+            </button>
+
+            
+
+            
+            </div>
+        </section>
+
+        <!-- Detail view (opens when clicking a piece, stays beneath your fixed header) -->
+        <div
+            class="playground-detail"
+            id="playground-detail"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="detail-title"
+            hidden
+        >
+            <div class="playground-detail__inner">
+            <aside class="playground-detail__info">
+                <div class="playground-detail__top">
+                <button type="button" class="playground-detail__close" id="detail-close">← Back to playground</button>
+                <div class="playground-detail__identity">
+                    <h2 class="playground-detail__title" id="detail-title"></h2>
+                    <p class="playground-detail__meta">
+                        <span id="detail-category"></span>
+                        <span id="detail-year"></span>
+                    </p>
+                </div>
+                </div>
+
+                <div class="playground-detail__bottom">
+                <div class="playground-detail__section">
+                    <h3>Overview</h3>
+                    <p id="detail-overview"></p>
+                </div>
+
+                <div class="playground-detail__section" id="detail-credits-wrap">
+                    <h3>Credits</h3>
+                    <p id="detail-credits"></p>
+                </div>
+                </div>
+            </aside>
+            <div class="playground-detail__media">
+                <img id="detail-image" src="" alt="">
+            </div>
+            </div>
+        </div>
+        </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+            <nav class="footer-nav" aria-label="Footer navigation">
+              <span class="footer-label">Explore</span>
+              <a href="index.html" class="footer-nav-home">Home</a>
+              <a href="work.html" class="footer-nav-works">Works</a>
+              <a href="about.html" class="footer-nav-about">About</a>
+              <a href="playground.html" class="footer-nav-playground">Playground</a>
+            </nav>
+
+            <div class="footer-social">
+              <span class="footer-label">Find me elsewhere</span>
+              <a class="footer-nav-social" href="https://www.facebook.com/letranbinhnguyen/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <img src="assets/home/facebook-icon.svg" class="footer-social-icon" alt="Facebook">
+                <span class="footer-social-text wave-link">Facebook</span>
+              </a>
+              <a class="footer-nav-social" href="https://www.instagram.com/sidequestofbnguyn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <img src="assets/home/instagram-icon.svg" class="footer-social-icon" alt="Instagram">
+                <span class="footer-social-text wave-link">Instagram</span>
+              </a>
+              <a class="footer-nav-social" href="mailto:binhnguyenlt3010@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail">
+                <img src="assets/home/gmail-icon.svg" class="footer-social-icon" alt="Gmail">
+                <span class="footer-social-text wave-link">Gmail</span>
+              </a>
+            </div>
+      </div>
+
+      <div class="footer-wordmark">
+            <picture>
+              <source media="(max-width: 600px)" srcset="assets/home/footer-mobile.svg">
+              <source media="(max-width: 1024px)" srcset="assets/home/footer-tablet-2x.webp">
+              <img src="assets/home/footer-desktop-2x.webp" class="footer-lettermark" alt="Binh Nguyen">
+            </picture>
+      </div>
+
+      <hr class="solid">
+
+      <div class="footer-bottom">
+            <p>Copyright © 2026 Binh Nguyen<br>All rights reserved.</p>
+            <p>All roads lead to somewhere!</p>
+            <a href="#home" class="footer-back-to-top" aria-label="Back to top">
+              <span>Back to top</span>
+              <img src="assets/home/footer-button-mobile.svg" class="footer-back-to-top-icon" alt="">
+            </a>
+      </div>
+    </footer>
+  </body>
+</html>
